@@ -1,0 +1,858 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.6">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"&gt;</p>
+<p class="p1">&lt;html dir="ltr" lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="utf-8" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta content="width=device-width, initial-scale=1" name="viewport" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="x-apple-disable-message-reformatting" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta content="IE=edge" http-equiv="X-UA-Compatible" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta content="telephone=no" name="format-detection" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;Meet tracking that fits real life&lt;/title&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!--[if (mso 16)]&gt;&lt;style type="text/css"&gt; <span class="Apple-converted-space">    </span>a {text-decoration: none;} <span class="Apple-converted-space">    </span>&lt;/style&gt;&lt;![endif]--&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!--[if gte mso 9]&gt;&lt;style&gt;sup { font-size: 100% !important; }&lt;/style&gt;&lt;![endif]--&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!--[if gte mso 9]&gt;&lt;noscript&gt; &lt;xml&gt; &lt;o:OfficeDocumentSettings&gt; &lt;o:AllowPNG&gt;&lt;/o:AllowPNG&gt; &lt;o:PixelsPerInch&gt;96&lt;/o:PixelsPerInch&gt; &lt;/o:OfficeDocumentSettings&gt; &lt;/xml&gt; &lt;/noscript&gt;</p>
+<p class="p1">&lt;![endif]--&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!--[if mso]&gt;&lt;xml&gt; &lt;w:WordDocument xmlns:w="urn:schemas-microsoft-com:office:word"&gt; &lt;w:DontUseAdvancedTypographyReadingMail/&gt; &lt;/w:WordDocument&gt; &lt;/xml&gt;</p>
+<p class="p1">&lt;![endif]--&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!--[if !mso]&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link href="https://fonts.googleapis.com/css?family=Merriweather:400,400i,700,700i" rel="stylesheet" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link href="https://fonts.googleapis.com/css?family=Roboto:400,400i,700,700i" rel="stylesheet" /&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!--&lt;![endif]--&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;style type="text/css"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.rollover:hover .rollover-first {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>max-height: 0px !important;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>display: none !important;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.rollover:hover .rollover-second {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>max-height: none !important;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>display: block !important;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.rollover span {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>font-size: 0px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>u+.body img~div div {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>display: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>#outlook a {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>padding: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>span.MsoHyperlink,</p>
+<p class="p1"><span class="Apple-converted-space">      </span>span.MsoHyperlinkFollowed {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>color: inherit;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>mso-style-priority: 99;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>a.r {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>mso-style-priority: 100 !important;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>text-decoration: none !important;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>a[x-apple-data-detectors],</p>
+<p class="p1"><span class="Apple-converted-space">      </span>#MessageViewBody a {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>color: inherit !important;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>text-decoration: none !important;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>font-size: inherit !important;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>font-family: inherit !important;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>font-weight: inherit !important;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>line-height: inherit !important;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.f {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>display: none;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>float: left;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>width: 0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>max-height: 0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>line-height: 0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>mso-hide: all;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.v:hover {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>border-color: #42d159 #42d159 #42d159 #42d159 !important;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>background: #33db4f !important;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.v:hover a.r,</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.v:hover button.r {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>background: #33db4f !important;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>td .v-1664539622340:hover {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>border-color: #20ba3a #20ba3a #20ba3a #20ba3a !important;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>background: #80fb7c !important;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>border-style: solid solid solid solid !important;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>td .v:hover a.r-1734010320776 {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>background: #efefef !important;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>color: #05462d !important;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>td .v-1734010320776:hover {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>background: #efefef !important;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>td .v:hover a.r-1664541145059 {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>background: #80fb7c !important;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>color: #05462d !important;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>@media only screen and (max-width:600px) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.bh {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>padding-right: 40px !important</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.bg {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>padding-left: 40px !important</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>*[class="gmail-fix"] {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>display: none !important</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>p,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>a {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>line-height: 120% !important</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>h1,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>h1 a {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>line-height: 120% !important</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>h2,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>h2 a {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>line-height: 120% !important</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>h3,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>h3 a {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>line-height: 120% !important</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>h4,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>h4 a {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>line-height: 120% !important</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>h5,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>h5 a {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>line-height: 120% !important</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>h6,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>h6 a {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>line-height: 120% !important</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.bd p {}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.bc p {}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>h1 {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>font-size: 28px !important;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>text-align: left;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>margin-bottom: 12px !important</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>h2 {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>font-size: 24px !important;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>text-align: left;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>margin-bottom: 10px !important</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>h3 {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>font-size: 20px !important;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>text-align: left;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>margin-bottom: 8px !important</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>h4 {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>font-size: 24px !important;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>text-align: left</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>h5 {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>font-size: 20px !important;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>text-align: left</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>h6 {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>font-size: 16px !important;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>text-align: left</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.be p,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.be a {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>font-size: 22px !important</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.bd p,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.bd a {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>font-size: 18px !important</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.bc p,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.bc a {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>font-size: 16px !important</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.y,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.y h1,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.y h2,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.y h3,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.y h4,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.y h5,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.y h6 {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>text-align: center !important</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.z,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.z h1,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.z h2,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.z h3,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.z h4,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.z h5,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.z h6 {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>text-align: left !important</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.x .rollover:hover .rollover-second,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.y .rollover:hover .rollover-second,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.z .rollover:hover .rollover-second {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>display: inline !important</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>a.r,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>button.r {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>font-size: 16px !important;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>padding: 10px 20px 10px 20px !important;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>line-height: 120% !important</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>a.r,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>button.r,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.v {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>display: inline-block !important</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.q,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.q .r,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.s,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.s td,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.d.c {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>display: inline-block !important</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.k table,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.l table,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.m table,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.k,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.m,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.l {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>width: 100% !important;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>max-width: 600px !important</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.adapt-img {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>width: 100% !important;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>height: auto !important</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>table.c,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.esd-block-html table {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>width: auto !important</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.h-auto {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>height: auto !important</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.img-4548 {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>width: 120px !important</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.a .b,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.a .b * {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>font-size: 14px !important</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>@media screen and (max-width:384px) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.mail-message-content {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>width: 414px !important</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta content="noindex, nofollow, noarchive" name="robots" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta content="noindex, nofollow, noarchive" name="googlebot" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;body class="body" data-new-gr-c-s-loaded="14.1136.0" style="width:100%;height:100%;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;padding:0;Margin:0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div style="display:none"&gt;Real guidance. Less effort. No pressure. See what’s new at Lifesum!&lt;/div&gt; &lt;span style="display:none !important;font-size:0px;line-height:0;color:#ffffff;visibility:hidden;opacity:0;height:0;width:0;mso-hide:all"&gt;Text it. Snap it. Scan it. Get instant, personalized feedback. Done.&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="es-wrapper-color" dir="ltr" style="background-color:#F5EBE1"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;!--[if gte mso 9]&gt;&lt;v:background xmlns:v="urn:schemas-microsoft-com:vml" fill="t"&gt; &lt;v:fill type="tile" color="#F5EBE1"&gt;&lt;/v:fill&gt; &lt;/v:background&gt;&lt;![endif]--&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;table cellpadding="0" cellspacing="0" class="es-wrapper" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px;padding:0;Margin:0;width:100%;height:100%;background-repeat:repeat;background-position:center top;background-color:#F5EBE1" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td class="es-m-margin" style="padding:0;Margin:0" valign="top"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;table align="center" cellpadding="0" cellspacing="0" class="l" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px;width:100%;table-layout:fixed !important;background-color:transparent;background-repeat:repeat;background-position:center top"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;td align="center" style="padding:0;Margin:0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>&lt;table align="center" bgcolor="#F5EBE1" cellpadding="0" cellspacing="0" class="be" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px;background-color:#f5ebe1;width:600px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;td align="left" bgcolor="#faf5f0" class="bg bh" style="padding:0;Margin:0;padding-right:20px;padding-left:20px;background-color:#faf5f0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;table cellpadding="0" cellspacing="0" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;td align="center" style="padding:0;Margin:0;width:560px" valign="top"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;table cellpadding="0" cellspacing="0" role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;td class="esdev-disable-select" style="padding:0;Margin:0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;table role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                      </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>&lt;td align="center" style="padding:0;Margin:0"&gt; &lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                      </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;td align="center" class="logo_mobile" style="padding:0;Margin:0;padding-top:5px;padding-bottom:5px;font-size:0px"&gt;&lt;img alt="Logo lifesum" border="0" class="logo_mobile img-4548" src="https://lbujpn.stripocdn.email/content/guids/CABINET_63f6122284092d3bd288bee355257356a6ede12f97d21750b128d513c369065a/images/logos.png" style="display:block;font-size:18px;border:0;outline:none;text-decoration:none;margin:0;height:auto;text-align:center" width="25%" /&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;td class="esdev-disable-select" style="padding:0;Margin:0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;table role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                      </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>&lt;td align="center" style="padding:0;Margin:0"&gt; &lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                      </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;td align="left" style="padding:0;Margin:0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;table cellpadding="0" cellspacing="0" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;td align="left" style="padding:0;Margin:0;width:600px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;table cellpadding="0" cellspacing="0" role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;td align="center" style="padding:0;Margin:0;font-size:0px"&gt;&lt;a href="#" style="mso-line-height-rule:exactly;text-decoration:underline;color:#21BA3A;font-size:26px"&gt;&lt;img alt="Person taking a photo of their meal using Lifesum's AI tracking feature" class="adapt-img" src="https://lbujpn.stripocdn.email/content/guids/CABINET_9605c2644bf97cdb01e501e002c43e4ec68e3055385dda1286946da4c775d0ec/images/newyear2026_emailheader_2.png" style="display:block;font-size:18px;border:0;outline:none;text-decoration:none;margin:0" title="Person taking a photo of their meal using Lifesum's AI tracking feature" width="600" /&gt;&lt;/a&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;table align="center" cellpadding="0" cellspacing="0" class="k" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px;width:100%;table-layout:fixed !important"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;td align="center" style="padding:0;Margin:0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>&lt;table align="center" bgcolor="#FAF5F0" cellpadding="0" cellspacing="0" class="bd" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px;background-color:#faf5f0;width:600px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;td align="left" bgcolor="#FAF5F0" style="padding:0;Margin:0;padding-top:20px;padding-right:40px;padding-left:40px;background-color:#faf5f0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;table cellpadding="0" cellspacing="0" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;td align="center" style="padding:0;Margin:0;width:520px" valign="top"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;table cellpadding="0" cellspacing="0" role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;td align="left" style="padding:0;Margin:0;padding-top:5px;padding-bottom:5px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;h1 style="Margin:0;font-family:'TT Norms Pro', roboto, 'helvetica neue', helvetica, arial, sans-serif;mso-line-height-rule:exactly;letter-spacing:0;font-size:36px;font-style:normal;font-weight:normal;line-height:43.2px;color:#222222;margin-bottom:12px"&gt;&lt;strong style="font-weight:700 !important"&gt;Tracking that fits real life&lt;br&gt;&lt;/strong&gt;&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;td align="left" style="padding:0;Margin:0;padding-right:40px;padding-left:40px;padding-bottom:10px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;table cellpadding="0" cellspacing="0" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;td align="left" style="padding:0;Margin:0;width:520px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;table cellpadding="0" cellspacing="0" role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;td align="left" style="padding:0;Margin:0;padding-bottom:5px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;p class="z" style="Margin:0;mso-line-height-rule:exactly;font-family:'TT Norms Pro', roboto, 'helvetica neue', helvetica, arial, sans-serif;line-height:30px;letter-spacing:0;color:#222222;font-size:20px !important;margin-bottom:8px"&gt;Healthy habits don’t fall apart because people don’t care. They fall apart because things get busy. &lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;td align="left" style="padding:0;Margin:0;padding-bottom:5px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;p class="z" style="Margin:0;mso-line-height-rule:exactly;font-family:'TT Norms Pro', roboto, 'helvetica neue', helvetica, arial, sans-serif;line-height:30px;letter-spacing:0;color:#222222;font-size:20px !important;margin-bottom:8px"&gt;That’s why we’ve reworked how tracking works in Lifesum — to make it feel faster, more natural, and easier to keep up with, even on imperfect days. &lt;br&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;td align="left" style="padding:0;Margin:0;padding-bottom:5px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;p class="z" style="Margin:0;mso-line-height-rule:exactly;font-family:'TT Norms Pro', roboto, 'helvetica neue', helvetica, arial, sans-serif;line-height:30px;letter-spacing:0;color:#222222;font-size:20px !important;margin-bottom:8px"&gt;Logging food now works more like a conversation. You can type, snap a photo, scan a barcode, or use voice — all in one place — with smart suggestions based on what you usually eat. &lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;td align="left" style="padding:0;Margin:0;padding-bottom:5px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;p class="z" style="Margin:0;mso-line-height-rule:exactly;font-family:'TT Norms Pro', roboto, 'helvetica neue', helvetica, arial, sans-serif;line-height:30px;letter-spacing:0;color:#222222;font-size:20px !important;margin-bottom:8px"&gt;With Lifesum Premium, you unlock smarter tracking that adapts to you — making consistency easier from day one.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;td align="left" style="Margin:0;padding-right:40px;padding-left:40px;padding-bottom:10px;padding-top:10px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;table cellpadding="0" cellspacing="0" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;td align="center" style="padding:0;Margin:0;width:520px" valign="top"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;table cellpadding="0" cellspacing="0" role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;td align="center" style="padding:0;Margin:0"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;!--[if mso]&gt;&lt;a href="https://lifesum.com/deep/premium_purchase" target="_blank" hidden&gt; &lt;v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" esdevVmlButton href="https://lifesum.com/deep/premium_purchase" style="height:42px; v-text-anchor:middle; width:520px" arcsize="2%" stroke="f" fillcolor="#5af05a"&gt; &lt;w:anchorlock&gt;&lt;/w:anchorlock&gt; &lt;center style='color:#05462d; font-family:"TT Norms Pro", roboto, "helvetica neue", helvetica, arial, sans-serif; font-size:16px; font-weight:700; line-height:16px; mso-text-raise:1px'&gt;UNLOCK PREMIUM TRACKING&lt;/center&gt;</p>
+<p class="p1"><span class="Apple-converted-space"> </span>&lt;/v:roundrect&gt;&lt;/a&gt;</p>
+<p class="p1">&lt;![endif]--&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;!--[if !mso]&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- --&gt;&lt;span class="v-1664539622340 v msohide" style="border-style:solid;border-color:#33db4f;background:#5af05a;border-width:0px;display:inline-block;border-radius:8px;width:100%;mso-hide:all"&gt;&lt;a class="r msohide r-1664541145059" href="https://moe_mfgj.api-02.moengage.com/v1/emailclick?q=w4L1g7S_httce9.dMurwwCnafYPdrSXBkOtGVbmSG_.N4T3dWq4-OqHgp7i_mfkLEIUga04yYJMxmuaNR1ihxnZ2N9jeU1A47jL3Y2mZ6uC2L5s_gt.YsTpZUC8bCDJZCEs7R1FmdXuifpssemVT0T40JXif.2o.BlQPqykpQtJyeE6M._A2w6xdgbG9SpHydh3TIXGYZngN.JMTxzIpxhUdz95E3aKBpqPL3Np2Yw-BzDuJkqiH1At2WL6Kg2btirIrhsDBA_leJIIIgKW.vrK7rMf7jEpopurzUBSGs4CoVjcpfVd9g-s9uWuv2i4OzkX6qwbwiPBWFKzhIi33uh9wWY6uNoehOvqlaTvF5NSBuxuhkGlzIjSDr.DsxppXw-CF61.mYiseR3Jo6OJjvH3Qm6Q8LlMPJxjtEe4JFKFAhB-YQhAzbuGr64ngbAq3.zU.0JaDUxC5HvqGnC07oeJ50Qop2WGo5flXC6VvbUIO_XavxgkYkUzVaZ_3HX4Z2Kq__UsM4vDzrNPZumu4clVyy0ix76.iPcK5j26mVN6RSqGGoAt_FS_tleggMueEueakjgfTs16cYwO_h94emEXRsjKiqrrz5UDDENcU2_U_i_vGvNBd5qUH.lhHBZrHW0EHTLP41sB.mtpbZcvtVAfrthltLTg7j9VRlZ6CWWfqNuPMfZgkXEviDCSOFa2xF1VELny7NaFBOuI.1w8r5fjzwCOaI8DOjHvMaZEqNwNEiC3J.oG5Xg" style="mso-style-priority:100 !important;text-decoration:none !important;mso-line-height-rule:exactly;color:#05462d;font-size:16px;padding:12px 20px 12px 20px;display:inline-block;background:#5af05a;border-radius:8px;font-family:'TT Norms Pro', roboto, 'helvetica neue', helvetica, arial, sans-serif;font-weight:bold;font-style:normal;line-height:19.2px;width:auto;text-align:center;letter-spacing:2px;mso-padding-alt:0;mso-border-alt:10px solid #5af05a;mso-hide:all;padding-bottom:15px;padding-top:15px" target="_blank"&gt;UNLOCK PREMIUM TRACKING&lt;/a&gt;&lt;/span&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;!--&lt;![endif]--&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;td align="left" bgcolor="#FAF5F0" class="dark_bodybackgorund" style="padding:0;Margin:0;padding-right:20px;padding-left:20px;padding-top:10px;background-color:#faf5f0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;table cellpadding="0" cellspacing="0" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;td align="center" style="padding:0;Margin:0;width:560px" valign="top"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;table cellpadding="0" cellspacing="0" role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;td style="padding:0;Margin:0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;table role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                      </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>&lt;td align="center" style="padding:0;Margin:0"&gt; &lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                      </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;td align="left" style="Margin:0;padding-top:10px;padding-right:30px;padding-bottom:0px;padding-left:30px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;table cellpadding="0" cellspacing="0" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;td align="center" style="padding:0;Margin:0;width:540px" valign="top"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;table cellpadding="0" cellspacing="0" role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;td align="center" style="padding:0;Margin:0;font-size:0px"&gt;&lt;img alt="" class="adapt-img" src="https://lbujpn.stripocdn.email/content/guids/CABINET_4fac409c28b6a955e0f305de48d86df5/images/border.png" style="display:block;font-size:18px;border:0;outline:none;text-decoration:none;margin:0" width="520" /&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;td align="left" bgcolor="#FAF5F0" class="dark_bodybackgorund" style="padding:0;Margin:0;padding-right:20px;padding-left:20px;padding-top:10px;background-color:#faf5f0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;table cellpadding="0" cellspacing="0" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;td align="center" style="padding:0;Margin:0;width:560px" valign="top"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;table cellpadding="0" cellspacing="0" role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;td style="padding:0;Margin:0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;table role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                      </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>&lt;td align="center" style="padding:0;Margin:0"&gt; &lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                      </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;td align="left" style="padding:0;Margin:0;padding-top:10px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;table cellpadding="0" cellspacing="0" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;td align="center" style="padding:0;Margin:0;width:600px" valign="top"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;table cellpadding="0" cellspacing="0" role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;td align="center" style="padding:0;Margin:0;padding-bottom:10px;padding-right:10px;padding-left:10px;font-size:0px"&gt;&lt;a href="#" style="mso-line-height-rule:exactly;text-decoration:underline;color:#2CB543;font-size:18px"&gt;&lt;img alt="Screenshot of the updated look of the Diary page in the Lifesum app" class="adapt-img" src="https://lbujpn.stripocdn.email/content/guids/CABINET_aaee0d2b79b8268c64e4982613320888bb97e6cf6f9cefacc83858629cc0c087/images/new_year_2026_updated_diary.png" style="display:block;font-size:18px;border:0;outline:none;text-decoration:none;margin:0" title="Screenshot of the updated look of the Diary page in the Lifesum app" width="520" /&gt;&lt;/a&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;td align="left" style="padding:0;Margin:0;padding-right:40px;padding-left:40px;padding-top:10px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;table cellpadding="0" cellspacing="0" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;td align="center" style="padding:0;Margin:0;width:520px" valign="top"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;table cellpadding="0" cellspacing="0" role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;td align="left" style="padding:0;Margin:0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;h3 style="Margin:0;font-family:'TT Norms Pro', roboto, 'helvetica neue', helvetica, arial, sans-serif;mso-line-height-rule:exactly;letter-spacing:0;font-size:28px;font-style:normal;font-weight:normal;line-height:33.6px;color:#222222;margin-bottom:8px"&gt;&lt;strong style="font-weight:700 !important"&gt;See your day at a glance&lt;/strong&gt;&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;td align="left" style="padding:0;Margin:0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;p style="Margin:0;mso-line-height-rule:exactly;font-family:'TT Norms Pro', roboto, 'helvetica neue', helvetica, arial, sans-serif;line-height:30px;letter-spacing:0;color:#222222;font-size:20px !important;margin-bottom:8px"&gt;Your Diary is clearer and easier to read. Daily calories and macronutrient goals are front and center, so you always know where you stand — without digging through screens.&lt;br&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;td align="left" bgcolor="#faf5f0" class="dark_bodybackgorund" style="Margin:0;padding-top:10px;padding-right:30px;padding-bottom:0px;padding-left:30px;background-color:#faf5f0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;table cellpadding="0" cellspacing="0" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;td align="center" style="padding:0;Margin:0;width:540px" valign="top"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;table cellpadding="0" cellspacing="0" role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;td style="padding:0;Margin:0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;table role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                      </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>&lt;td align="center" style="padding:0;Margin:0"&gt; &lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                      </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;td align="left" style="padding:0;Margin:0;padding-top:10px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;table cellpadding="0" cellspacing="0" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;td align="center" style="padding:0;Margin:0;width:600px" valign="top"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;table cellpadding="0" cellspacing="0" role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;td align="center" style="padding:0;Margin:0;padding-bottom:10px;padding-right:10px;padding-left:10px;font-size:0px"&gt;&lt;a href="#" style="mso-line-height-rule:exactly;text-decoration:underline;color:#2CB543;font-size:18px"&gt;&lt;img alt="Screenshot of the updated chat window for AI tracking inside the Lifesum app" class="adapt-img" src="https://lbujpn.stripocdn.email/content/guids/CABINET_aaee0d2b79b8268c64e4982613320888bb97e6cf6f9cefacc83858629cc0c087/images/new_year_2026_updated_chat_ui.png" style="display:block;font-size:18px;border:0;outline:none;text-decoration:none;margin:0" title="Screenshot of the updated chat window for AI tracking inside the Lifesum app" width="520" /&gt;&lt;/a&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;td align="left" style="padding:0;Margin:0;padding-right:40px;padding-left:40px;padding-top:10px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;table cellpadding="0" cellspacing="0" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;td align="center" style="padding:0;Margin:0;width:520px" valign="top"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;table cellpadding="0" cellspacing="0" role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;td align="left" style="padding:0;Margin:0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;h3 style="Margin:0;font-family:'TT Norms Pro', roboto, 'helvetica neue', helvetica, arial, sans-serif;mso-line-height-rule:exactly;letter-spacing:0;font-size:28px;font-style:normal;font-weight:normal;line-height:33.6px;color:#222222;margin-bottom:8px"&gt;&lt;strong style="font-weight:700 !important"&gt;Track food the way that feels natural&lt;/strong&gt;&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;td align="left" style="padding:0;Margin:0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;p style="Margin:0;mso-line-height-rule:exactly;font-family:'TT Norms Pro', roboto, 'helvetica neue', helvetica, arial, sans-serif;line-height:30px;letter-spacing:0;color:#222222;font-size:20px !important;margin-bottom:8px"&gt;Logging now works like a conversation. Use text, photos, voice or barcode scanning in one simple flow — with smart suggestions based on what you usually eat.&lt;br&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;td align="left" bgcolor="#faf5f0" class="dark_bodybackgorund" style="Margin:0;padding-top:10px;padding-right:30px;padding-bottom:0px;padding-left:30px;background-color:#faf5f0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;table cellpadding="0" cellspacing="0" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;td align="center" style="padding:0;Margin:0;width:540px" valign="top"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;table cellpadding="0" cellspacing="0" role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;td style="padding:0;Margin:0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;table role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                      </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>&lt;td align="center" style="padding:0;Margin:0"&gt; &lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                      </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;td align="left" style="padding:0;Margin:0;padding-top:10px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;table cellpadding="0" cellspacing="0" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;td align="center" style="padding:0;Margin:0;width:600px" valign="top"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;table cellpadding="0" cellspacing="0" role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;td align="center" style="padding:0;Margin:0;padding-bottom:10px;padding-right:10px;padding-left:10px;font-size:0px"&gt;&lt;a href="#" style="mso-line-height-rule:exactly;text-decoration:underline;color:#2CB543;font-size:18px"&gt;&lt;img alt="Screenshot of the new AI-powered Meal Rating feature in the Lifesum app" class="adapt-img" src="https://lbujpn.stripocdn.email/content/guids/CABINET_aaee0d2b79b8268c64e4982613320888bb97e6cf6f9cefacc83858629cc0c087/images/new_year_2026_new_meal_rating.png" style="display:block;font-size:18px;border:0;outline:none;text-decoration:none;margin:0" title="Screenshot of the new AI-powered Meal Rating feature in the Lifesum app" width="520" /&gt;&lt;/a&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;td align="left" style="padding:0;Margin:0;padding-right:40px;padding-left:40px;padding-top:10px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;table cellpadding="0" cellspacing="0" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;td align="center" style="padding:0;Margin:0;width:520px" valign="top"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;table cellpadding="0" cellspacing="0" role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;td align="left" style="padding:0;Margin:0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;h3 style="Margin:0;font-family:'TT Norms Pro', roboto, 'helvetica neue', helvetica, arial, sans-serif;mso-line-height-rule:exactly;letter-spacing:0;font-size:28px;font-style:normal;font-weight:normal;line-height:33.6px;color:#222222;margin-bottom:8px"&gt;&lt;strong style="font-weight:700 !important"&gt;Understand every meal, instantly&lt;/strong&gt;&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;td align="left" style="padding:0;Margin:0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;p style="Margin:0;mso-line-height-rule:exactly;font-family:'TT Norms Pro', roboto, 'helvetica neue', helvetica, arial, sans-serif;line-height:30px;letter-spacing:0;color:#222222;font-size:20px !important;margin-bottom:8px"&gt;Each meal now gets a personalized rating and feedback. See what worked well, what could be improved, and get practical tips for your next meal — tailored to your goals. &lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;td align="left" bgcolor="#faf5f0" class="dark_bodybackgorund" style="Margin:0;padding-top:10px;padding-right:30px;padding-bottom:0px;padding-left:30px;background-color:#faf5f0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;table cellpadding="0" cellspacing="0" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;td align="center" style="padding:0;Margin:0;width:540px" valign="top"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;table cellpadding="0" cellspacing="0" role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;td style="padding:0;Margin:0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;table role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                      </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>&lt;td align="center" style="padding:0;Margin:0"&gt; &lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                      </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;td align="left" bgcolor="#faf5f0" class="dark_bodybackgorund" style="Margin:0;padding-top:10px;padding-right:30px;padding-bottom:0px;padding-left:30px;background-color:#faf5f0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;table cellpadding="0" cellspacing="0" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;td align="center" style="padding:0;Margin:0;width:540px" valign="top"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;table cellpadding="0" cellspacing="0" role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;td style="padding:0;Margin:0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;table role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                      </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>&lt;td align="center" style="padding:0;Margin:0"&gt; &lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                      </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;td align="left" style="padding:0;Margin:0;padding-top:10px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;table cellpadding="0" cellspacing="0" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;td align="center" style="padding:0;Margin:0;width:600px" valign="top"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;table cellpadding="0" cellspacing="0" role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;td align="center" style="padding:0;Margin:0;padding-bottom:10px;padding-right:10px;padding-left:10px;font-size:0px"&gt;&lt;a href="#" style="mso-line-height-rule:exactly;text-decoration:underline;color:#2CB543;font-size:18px"&gt;&lt;img alt="Screenshot of the new daily personalized feedback powered by AI in the Diary page of the Lifesum app" class="adapt-img" src="https://lbujpn.stripocdn.email/content/guids/CABINET_aaee0d2b79b8268c64e4982613320888bb97e6cf6f9cefacc83858629cc0c087/images/new_year_2026_new_daily_feedback.png" style="display:block;font-size:18px;border:0;outline:none;text-decoration:none;margin:0" title="Screenshot of the new daily personalized feedback powered by AI in the Diary page of the Lifesum app" width="520" /&gt;&lt;/a&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;td align="left" style="padding:0;Margin:0;padding-right:40px;padding-left:40px;padding-top:10px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;table cellpadding="0" cellspacing="0" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;td align="center" style="padding:0;Margin:0;width:520px" valign="top"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;table cellpadding="0" cellspacing="0" role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;td align="left" style="padding:0;Margin:0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;h3 style="Margin:0;font-family:'TT Norms Pro', roboto, 'helvetica neue', helvetica, arial, sans-serif;mso-line-height-rule:exactly;letter-spacing:0;font-size:28px;font-style:normal;font-weight:normal;line-height:33.6px;color:#222222;margin-bottom:8px"&gt;&lt;strong style="font-weight:700 !important"&gt;Get daily feedback that actually helps&lt;/strong&gt;&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;td align="left" style="padding:0;Margin:0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;p style="Margin:0;mso-line-height-rule:exactly;font-family:'TT Norms Pro', roboto, 'helvetica neue', helvetica, arial, sans-serif;line-height:30px;letter-spacing:0;color:#222222;font-size:20px !important;margin-bottom:8px"&gt;Your Diary now gives you personalized insights powered by AI that knows you. Based on your meals, your goals, and your habits, you’ll see gentle guidance like patterns to improve — without the judgment.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;td align="left" bgcolor="#faf5f0" class="dark_bodybackgorund" style="Margin:0;padding-top:10px;padding-right:30px;padding-bottom:0px;padding-left:30px;background-color:#faf5f0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;table cellpadding="0" cellspacing="0" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;td align="center" style="padding:0;Margin:0;width:540px" valign="top"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;table cellpadding="0" cellspacing="0" role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;td style="padding:0;Margin:0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;table role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                      </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>&lt;td align="center" style="padding:0;Margin:0"&gt; &lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                      </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;td align="left" bgcolor="#FAF5F0" style="Margin:0;padding-right:20px;padding-left:20px;padding-top:10px;padding-bottom:20px;background-color:#faf5f0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;table cellpadding="0" cellspacing="0" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;td align="center" background="https://lbujpn.stripocdn.email/content/guids/CABINET_d862b26c34f802f2e0e5a525d6a7f62512194b6e2611e8d95f0dee5ca054a12a/images/image_3_mzs.png" style="padding:0;Margin:0;border-radius:8px;background-color:#023030;background-repeat:repeat;width:560px;background-image:url(https://lbujpn.stripocdn.email/content/guids/CABINET_d862b26c34f802f2e0e5a525d6a7f62512194b6e2611e8d95f0dee5ca054a12a/images/image_3_mzs.png);background-position:left top" valign="top"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;table cellpadding="0" cellspacing="0" role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;td align="center" style="padding:0;Margin:0;padding-right:20px;padding-left:20px;padding-top:40px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;h3 class="y" style="Margin:0;font-family:'TT Norms Pro', roboto, 'helvetica neue', helvetica, arial, sans-serif;mso-line-height-rule:exactly;letter-spacing:0;font-size:24px;font-style:normal;font-weight:normal;line-height:36px;color:#222222;margin-bottom:8px"&gt;&lt;strong style="font-weight:700 !important"&gt; With Lifesum Premium, you unlock smarter tracking that adapts to you — making consistency easier from day one. &lt;/strong&gt;&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;td style="padding:0;Margin:0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;table role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                      </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>&lt;td align="center" style="padding:0;Margin:0"&gt; &lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                      </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;td align="center" style="padding:0;Margin:0;padding-right:20px;padding-left:20px;padding-bottom:20px"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;!--[if mso]&gt;&lt;a href="https://lifesum.com/deep/premium_purchase" target="_blank" hidden&gt; &lt;v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" esdevVmlButton href="https://lifesum.com/deep/premium_purchase" style="height:42px; v-text-anchor:middle; width:520px" arcsize="2%" stroke="f" fillcolor="#ffffff"&gt; &lt;w:anchorlock&gt;&lt;/w:anchorlock&gt; &lt;center style='color:#05462d; font-family:"TT Norms Pro", roboto, "helvetica neue", helvetica, arial, sans-serif; font-size:16px; font-weight:700; line-height:16px; mso-text-raise:1px'&gt;UPGRADE TO PREMIUM&lt;/center&gt;</p>
+<p class="p1"><span class="Apple-converted-space"> </span>&lt;/v:roundrect&gt;&lt;/a&gt;</p>
+<p class="p1">&lt;![endif]--&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;!--[if !mso]&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- --&gt;&lt;span class="v-1734010320776 v msohide" style="border-style:solid;border-color:#33db4f;background:#ffffff;border-width:0px;display:inline-block;border-radius:8px;width:100%;mso-hide:all"&gt;&lt;a class="r msohide r-1734010320776" href="https://moe_mfgj.api-02.moengage.com/v1/emailclick?q=aP.bSaBYrHag6NEmXgJfN1NCKRUJ.VaBN0oKU0ulHiUVMBJzs_c-bYen..6.ny9WxbGk4VZ.nZcX27JOFWIrzteWUU11_8cthp5VN5oIlkJ73i.7kLv2UXb7nNnsjFLPEdOCNiYpdJIP_va456QHTNrl.NGuPN_GzWE6gLr6595JjOyhmkn.oh8BzJVCg_KIeuTE9EuSUb1REpXKYxuxboCg7RscTU5S3Pozs_smcQ-BzDuJkqiH1At2WL6Kg2btirIrhsDBA_leJIIIgKW.vrK7rMf7jEpopurzUBSGs4CoVjcpfVd9g-s9uWuv2i4OzkX6qwbwiPBWFKzhIi33uh9wWY6uNoehOvqlaTvF5NSBuxuhkGlzIjSDr.DsxppXw-neAljaPj1ZnT6bBkgISCQllJJF.mLzkLVZSY0rezXlE3-FJRGyTsMGEc6fq434wzBhPxEQBWClmvetJz3d_NDCtdQ5W_JmtbpTVlezHsK9j4AuBmIhfdO0tpm83Uj4DUTPv.aeAabu.TRq4HOzMnhGqbXmhCc3T1k.PcRm8wT4iLxZJGaq8zIl8TscCx_zfZ9vrmXJOS_g.BsjXX0_oDeCTCzBALXzc5DtiBAS1JV7lB.joa1epSgWK9Ibk5GkCtfBist1UiTrodxwslr79TSH6Zgyegrcsqfc_bD1QtgZoJNg8SWBGtOO462r65RKtIdnJM7ArCpSsMOHR8MYsvSoK3gEL1RPvl7EBZL8is9pBVEmpPVi7Q" style="mso-style-priority:100 !important;text-decoration:none !important;mso-line-height-rule:exactly;color:#05462d;font-size:16px;padding:12px 20px 12px 20px;display:inline-block;background:#ffffff;border-radius:8px;font-family:'TT Norms Pro', roboto, 'helvetica neue', helvetica, arial, sans-serif;font-weight:bold;font-style:normal;line-height:19.2px;width:auto;text-align:center;letter-spacing:2px;mso-padding-alt:0;mso-border-alt:10px solid #ffffff;mso-hide:all;padding-bottom:15px;padding-top:15px" target="_blank"&gt;UPGRADE TO PREMIUM&lt;/a&gt;&lt;/span&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;!--&lt;![endif]--&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;td align="left" style="padding:0;Margin:0;padding-right:40px;padding-left:40px;padding-top:10px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;table cellpadding="0" cellspacing="0" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;td align="center" style="padding:0;Margin:0;width:520px" valign="top"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;table cellpadding="0" cellspacing="0" role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;td align="left" class="a" style="padding:0;Margin:0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;p class="b" style="Margin:0;mso-line-height-rule:exactly;font-family:'TT Norms Pro', roboto, 'helvetica neue', helvetica, arial, sans-serif;line-height:21px;letter-spacing:0;color:#222222;font-size:14px;margin-bottom:8px"&gt;*The features described above require an active Lifesum Premium subscription and the latest version of the app from the App Store or Google Play.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;td align="left" bgcolor="#faf5f0" class="dark_bodybackgorund" style="Margin:0;padding-top:10px;padding-right:30px;padding-bottom:0px;padding-left:30px;background-color:#faf5f0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;table cellpadding="0" cellspacing="0" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;td align="center" style="padding:0;Margin:0;width:540px" valign="top"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;table cellpadding="0" cellspacing="0" role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;td style="padding:0;Margin:0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;table role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                      </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>&lt;td align="center" style="padding:0;Margin:0"&gt; &lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                      </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;table align="center" cellpadding="0" cellspacing="0" class="m" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px;width:100%;table-layout:fixed !important;background-color:transparent;background-repeat:repeat;background-position:center top"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;td align="center" bgcolor="#f5ebe1" style="padding:0;Margin:0;background-color:#f5ebe1"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>&lt;table align="center" bgcolor="#FAF5F0" cellpadding="0" cellspacing="0" class="bc" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px;background-color:#faf5f0;width:600px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;td align="left" background="https://lbujpn.stripocdn.email/content/guids/CABINET_31e593db3b7bcd334dcc192a87a3c7954cd2e40b2966e25bd8d1a87bb7e7ca98/images/image_3.png" bgcolor="#023030" style="Margin:0;padding-top:20px;padding-right:40px;padding-left:40px;padding-bottom:30px;background-position:left top;background-color:#023030;background-image:url(https://lbujpn.stripocdn.email/content/guids/CABINET_31e593db3b7bcd334dcc192a87a3c7954cd2e40b2966e25bd8d1a87bb7e7ca98/images/image_3.png);background-repeat:repeat"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;table cellpadding="0" cellspacing="0" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;td align="center" style="padding:0;Margin:0;width:520px" valign="top"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;table cellpadding="0" cellspacing="0" role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px" width="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;td align="center" style="padding:0;Margin:0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;p style="Margin:0;mso-line-height-rule:exactly;font-family:'TT Norms Pro', roboto, 'helvetica neue', helvetica, arial, sans-serif;line-height:30px;letter-spacing:0;color:#000000;font-size:20px;margin-bottom:8px"&gt;&lt;strong style="font-weight:700 !important"&gt;Healthy Eating. Simplified.&lt;/strong&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;td align="center" style="padding:0;Margin:0;padding-top:10px;padding-bottom:20px;font-size:0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;table cellpadding="0" cellspacing="0" class="c s" dir="ltr" role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                      </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>&lt;td align="center" style="padding:0;Margin:0;padding-right:10px" valign="top"&gt;&lt;a href="https://moe_mfgj.api-02.moengage.com/v1/emailclick?q=VWsWYsnKJcnJP_vXGd_iGEHvcirTtRD198omWOpXAIFqwqBfTcA-JMkF6HTrKVkZCUgx5BCCxUB9NpGWiflJBHmcI_Zdpk06AfSStEQPaLmpgIG8ymdVuQw3O_WnpeRl1i157eKay4e2vLF4sBiEh0IYLd4VpL_snKANKVkgrGjW.Z32HoAoxYTlPzVp6Ba.jjAzHo4BzXGcvuNNFxUA_bI0LuuxpPDEe2dQxvb_aQ-BzDuJkqiH1At2WL6Kg2btirIrhsDBA_leJIIIgKW.vrK7rMf7jEpopurzUBSGs4CoVjcpfVd9g-s9uWuv2i4OzkX6qwbwiPBWFKzhIi33uh9wWY6uNoehOvqlaTvF5NSBuxuhkGlzIjSDr.DsxppXw-pO3IEggKgWuPrWivQUAEtTZ1shsMYmL3Ogy.eUDy8bDCZw-owvHIPtC2BMNTujpowpXfMjlPY7NSGiFCY1QKo6j4s25rI63xLzRtOtdaCDBSNlysglXjJ09Hkd3Vc34iT.0e71xh3yTnxK5ogNBoCCDFvelC6q5DIx9NDhCVYsbP8.JwFwytuBb3GOPbKaSmNB_BPkK7gqpksVxre76tHEWIGIX3qxkyRSDr1KyGsG.p6hfDGBGBQQ3xTFqIyVz4hM09TgNq5KtuswdahEeMx9pFXvlTlFb5rQFLWOe7hwL9pbFJX.qdUhCS7W5CqWvetLdm_3NVL0sMDIJIpRLFgz1jvkvg1_UCBlO0HjY" style="mso-line-height-rule:exactly;text-decoration:underline;color:#21BA3A;font-size:14px" target="_blank"&gt;&lt;img alt="Fb" height="32" src="https://lbujpn.stripocdn.email/content/assets/img/social-icons/logo-black/facebook-logo-black.png" style="display:block;font-size:18px;border:0;outline:none;text-decoration:none;margin:0" title="Facebook" width="32" /&gt;&lt;/a&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>&lt;td align="center" style="padding:0;Margin:0;padding-right:10px" valign="top"&gt;&lt;a href="https://moe_mfgj.api-02.moengage.com/v1/emailclick?q=UjPLdJtmVTtQRMeV2LUXMNGdva.A_2nnQjoL23FPCDcW5SgFqFc-ZO1QadKaaisZUDvvd8KDkwj4xjPkD2t_1.aC8mThdQQum_IIi9pUkeRLLAZS8udxGIzI5e0tBurBLtKk.uJ8G0aBhXnEShjQp8t9BGN1_BCFVcxMPsMiQKKwaE8BDyktdUv73yZG5Z2NUFZk3nHvhDfgnPY1zcYvZ6ncwFOJWN4XLj4JJh9mIg-BzDuJkqiH1At2WL6Kg2btirIrhsDBA_leJIIIgKW.vrK7rMf7jEpopurzUBSGs4CoVjcpfVd9g-s9uWuv2i4OzkX6qwbwiPBWFKzhIi33uh9wWY6uNoehOvqlaTvF5NSBuxuhkGlzIjSDr.DsxppXw-0HrQmHT08F4XAMmKlO.RmR5iaXVDB5xzwlPcmlx5JBBdjw-xyF1GhoQQTNlo5SsiKuWf.81vSsvRIZfLwUIBIigCWqpj6SpaSF9ndYNEpjdz60A8iO4Vpwnq1pA57gMzFbd9ncBctbnkMlqZW7Mr_6grZ0evJLVs38yJdNeaYqxE4V36xfWnfUGwKkkcE8XosQv2f0TdD5iom9VfZBwmiyUhNp609.fP0FVIwRMc1XMi8DIqF_pPrHICNZhB5_cMpCRyQ_fK9dBhsExRCRMSrHgZh7B6CgR8L3lOxjtUjjqsPb8gW76tdUfFAJfCUnFfxjOuwNUVHXC04Hmff.XK_51DgH3gxy3g_XhTfCF" style="mso-line-height-rule:exactly;text-decoration:underline;color:#21BA3A;font-size:14px" target="_blank"&gt;&lt;img alt="Ig" height="32" src="https://lbujpn.stripocdn.email/content/assets/img/social-icons/logo-black/instagram-logo-black.png" style="display:block;font-size:18px;border:0;outline:none;text-decoration:none;margin:0" title="Instagram" width="32" /&gt;&lt;/a&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>&lt;td align="center" style="padding:0;Margin:0;padding-right:10px" valign="top"&gt;&lt;a href="https://moe_mfgj.api-02.moengage.com/v1/emailclick?q=YXx.Uiz40_r7Q9XhIl6nvgrJOcrNu2UwVPr.Q34WleIqT5jcVeU-meMPzemIAV25oQtYJ9FXhetjxSvCfplcHCwWDFxgBfMJIhvftKZh4TpS2JXT1vcke3.4BfLLSUH3UcrNookLF_jfcWpjxF5jaqKNAE_jX5mizqle6T0nw8hB0uyklp3ovHJC7RwH7GOM1odeMFEuMkfegk3n1BVi5amjTXDSCwq6CemYmJyQxA-BzDuJkqiH1At2WL6Kg2btirIrhsDBA_leJIIIgKW.vrK7rMf7jEpopurzUBSGs4CoVjcpfVd9g-s9uWuv2i4OzkX6qwbwiPBWFKzhIi33uh9wWY6uNoehOvqlaTvF5NSBuxuhkGlzIjSDr.DsxppXw-UjKhxsKbhxCOMu0rsckCwajEWiweyWRBq_QyIwgQtrGD3g-fztg_kqJmmXX5Lcrs3WnmW1u8VjlxT6R3OtrM2Qa659W5QKS4x6yBS6uENlqRzdJtgyJAXdcdApyYsYkK5D0hAxZ4NBwF6MVmlPsR_sAdfEsYqLDS0Mv_fshpkc2WGBQ.VVW.pljI1nk1uR_iKdILdxJ2WFkv46BQLXHPvca_8ttcgwHGTRZIKy.2vW_PlwOn2LmFQzYODwLV2PzR73j3wYciQSuxbD1TIXkmF9gIyXag_OSmnztWomfNdUmQ4BS82ySLHXqnTLBytDe8uHPG1gDLGZ39YH3ENeDP25oQcEnPflWioVTBXlZmH3.Vx5oDT0bJHPPXSu6aRSL0wOVPeX5pxc" style="mso-line-height-rule:exactly;text-decoration:underline;color:#21BA3A;font-size:14px" target="_blank"&gt;&lt;img alt="Yt" height="32" src="https://lbujpn.stripocdn.email/content/assets/img/social-icons/logo-black/youtube-logo-black.png" style="display:block;font-size:18px;border:0;outline:none;text-decoration:none;margin:0" title="YouTube" width="32" /&gt;&lt;/a&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>&lt;td align="center" style="padding:0;Margin:0;padding-right:10px" valign="top"&gt;&lt;a href="https://moe_mfgj.api-02.moengage.com/v1/emailclick?q=KpUXaciWw5tLKXiSDn.6ZR7PnDp1om4OkIuv_ns2j0tFpv5.kJI-6_hAja_xLuoyXLyr9XlJ80Lj0W2dxs4DMu6dvGOLVn7kc1Paq5RDb_wL0Z35XzxzjCHmyzitD457j9PZvRoPfSTqZIAySPqYKvBOP3G5tbtZEuJgF.Fud40Yx261A4yIc.FbKowVlrcr.bJVHTgDCFvegFu7S1RJWpk9PqLhzgZipOgCym069Q-BzDuJkqiH1At2WL6Kg2btirIrhsDBA_leJIIIgKW.vrK7rMf7jEpopurzUBSGs4CoVjcpfVd9g-s9uWuv2i4OzkX6qwbwiPBWFKzhIi33uh9wWY6uNoehOvqlaTvF5NSBuxuhkGlzIjSDr.DsxppXw-rS2txXFaEWYIBfpGpGb9pUYDsEvqAEub1w6iBE4MZNpAAg-hYyEMvjA.WlDM8b3j4_Bv65L9xsodo_xI85b.rGjUuvdTzstSYvf8BWHP1KeLqh8E14MF9R9rlVReRUUuJsDIbCNGJ.SmU_R6GYDmess4XnZC7ZZfjTivhkX.kCRfmQ0j5_KbZQ4lXSzFIM46UTDG0h6cLbSLh6bVLHImDuk4BwX6WXbYk8i4CpJBupW870NRI8lKNrzZJ7fo71nbDAcnMlHJZJyCIm0N.yrCZlBBmFxDbTviEZ2h32F4damICuVcIn1ubBOwSLCRnjHrgMfVUBeulTfqjZCn0uJY5z7IEpAckr1H36yVhKSrvaN_w" style="mso-line-height-rule:exactly;text-decoration:underline;color:#21BA3A;font-size:14px" target="_blank"&gt;&lt;img alt="P" height="32" src="https://lbujpn.stripocdn.email/content/assets/img/social-icons/logo-black/pinterest-logo-black.png" style="display:block;font-size:18px;border:0;outline:none;text-decoration:none;margin:0" title="Pinterest" width="32" /&gt;&lt;/a&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>&lt;td align="center" style="padding:0;Margin:0" valign="top"&gt;&lt;a href="https://moe_mfgj.api-02.moengage.com/v1/emailclick?q=V9pCDI.C9T9MN3WFuqJJTUWdw1zqqwtEgKGQdLiz6Z5EraOUcKY-0LNuMo3vEdJ1dnxJUbu0DNQdeiLOwG7xFP6vBM7IQDMXvy97JYvclByh0NHEB5dJJA1bVwqeWjw7etCxEhPlv0JHcl9rtYXjpE4OnP4nCxPq45pT4WYIBjra3c0_d98CYi4ICS4yOs9NPGolxeBicKQ9lsfLCDz7iOiSZ5IM3qg_PpmiDbQ.mg-BzDuJkqiH1At2WL6Kg2btirIrhsDBA_leJIIIgKW.vrK7rMf7jEpopurzUBSGs4CoVjcpfVd9g-s9uWuv2i4OzkX6qwbwiPBWFKzhIi33uh9wWY6uNoehOvqlaTvF5NSBuxuhkGlzIjSDr.DsxppXw-MKVQIL.1LxziMmeOQxjNMl4iuWr_BWdsLGDTdN4FSZn.hA-QiyBps2E_ShrutWmfcFL9vIcVDJF8ogTAxzNLsxKH6ZCWetzDuj1kuf0tS_P1wLYgSKi2gUaUUyJB54IAUq_x2pcH5Ve6AWzWYNWq9gFS5DZqfQPA516lEEMCkiGZ9CzCT0wdvFzVGqV9JXxnkDkbyMcefszSluF9wF7uy7Z_qjiqfVbPgU6vWL2DvMFo1RHC5y9Rbny6vMy1asTBx4G_hPU63RK62Aznpi.vS0b7iueWaOeBJGIWofiHEcsE_L5rmB0CKgMKLG92IiANkgGknxFnssS_ZUIBaAyGrsU.gWMVmomGgH_NtpiUt8vGtxoS2DoUbyXRA" style="mso-line-height-rule:exactly;text-decoration:underline;color:#21BA3A;font-size:14px" target="_blank"&gt;&lt;img alt="Tt" height="32" src="https://lbujpn.stripocdn.email/content/assets/img/social-icons/logo-black/tiktok-logo-black.png" style="display:block;font-size:18px;border:0;outline:none;text-decoration:none;margin:0" title="TikTok" width="32" /&gt;&lt;/a&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                      </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;td align="center" style="padding:0;Margin:0;padding-bottom:10px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;p style="Margin:0;mso-line-height-rule:exactly;font-family:'TT Norms Pro', roboto, 'helvetica neue', helvetica, arial, sans-serif;line-height:27px;letter-spacing:0;color:#000000;font-size:18px;margin-bottom:8px"&gt;Repslagargatan 17B, 118 46 Stockholm&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;td align="center" style="padding:0;Margin:0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;p style="Margin:0;mso-line-height-rule:exactly;font-family:'TT Norms Pro', roboto, 'helvetica neue', helvetica, arial, sans-serif;line-height:21px;letter-spacing:1px;color:#000000;font-size:14px;margin-bottom:8px"&gt;&lt;u&gt;&lt;a data-msys-unsubscribe="1" href="#" style="mso-line-height-rule:exactly;text-decoration:underline;color:#000000;font-size:14px;font-family:'TT Norms Pro', roboto, 'helvetica neue', helvetica, arial, sans-serif;line-height:21px;letter-spacing:1px" target="_blank"&gt;Unsubscribe from email communication&lt;/a&gt;&lt;/u&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                              </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt; &lt;img alt="" src="https://trnjzqdm.r.eu-west-3.awstrack.me/I0/0113019b8e91be4c-554a4657-c016-4da7-a77e-d254d8abd7ab-000000/NY5iNfQxAo0muAPn2IB0XMG_Vkg=244" style="display: none; width: 1px; height: 1px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
