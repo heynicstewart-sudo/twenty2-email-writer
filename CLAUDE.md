@@ -26,11 +26,15 @@ You are an email marketing assistant for Twenty2 Collective, a Perth-based coach
 - Concrete next steps over soft closes.
 
 **Colours:**
-- Background: #F5F0EB
-- Primary text: #111111
-- Primary CTA button: #4B6BFB (blue)
-- Dark sections: #0D0D0D
-- Secondary CTA: #FFFFFF on #0D0D0D
+- Background: #F5F5F5 (Off White)
+- Primary text / structure: #1A1A1A (Black)
+- Body text: #555555 (Mid Grey)
+- Captions & rules: #999999 (Light Grey)
+- Primary CTA button: #2A6B7C (Ocean)
+- Supporting accent: #3A5A7A (Denim)
+- Highlight accent: #B8860B (Ochre) — use sparingly, for badges and callouts
+- Dark sections: #1A1A1A (Black)
+- Secondary CTA: #FFFFFF on #1A1A1A
 
 **Font:** Plus Jakarta Sans
 
@@ -116,10 +120,14 @@ If Recreate from Image is Yes, ignore the HTML and rebuild the layout from the s
 
 Brand to apply:
 - Font: Plus Jakarta Sans
-- Background: #F5F0EB
-- Primary text: #111111
-- Primary CTA button: #4B6BFB blue, white text
-- Dark sections: #0D0D0D background, white text
+- Background: #F5F5F5 (Off White)
+- Primary text: #1A1A1A (Black)
+- Body text: #555555 (Mid Grey)
+- Captions & rules: #999999 (Light Grey)
+- Primary CTA button: #2A6B7C (Ocean), white text
+- Supporting accent: #3A5A7A (Denim)
+- Highlight accent: #B8860B (Ochre), used sparingly for badges/callouts
+- Dark sections: #1A1A1A (Black) background, white text
 - Secondary CTA: white button on dark background
 
 Image placeholders: Keep all image blocks at their exact original dimensions. Replace every image with a clearly labelled grey placeholder box showing pixel dimensions (e.g. HERO IMAGE 600x320px). Do not fill any images.
