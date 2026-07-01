@@ -145,13 +145,35 @@ When Claude Design completes and `output/row_[ID]_design.html` exists in the rep
 3. Fix any truncated or distorted text
 4. Ensure all image placeholder labels are intact
 5. Save finalised file to `output/row_[ID]_final.html`
-6. Update the sheet:
-   - Column I (Subject Line) — paste the preferred subject line option
-   - Column J (Preview Text) — paste the preview text
-   - Column K (Copy Status) → "Final"
-   - Column L (Design Status) → "Ready to edit"
-   - Column M (HTML Output) → file path of final HTML
-   - Column O (Status) → "Ready to edit"
+
+### Delivery — save to Google Drive and notify Slack
+
+Do NOT rely on GitHub for delivery (sessions may have read-only repo access).
+Deliver every finished design to Google Drive, then post the folder link to Slack.
+
+Drive location: **output > Finalised Design** (folder ID `1sJC2B68i3I0tGCrVO5V9S7QFmpr7s0d0`).
+
+1. Create a NEW folder for this design inside Finalised Design, named
+   `Row [ID] - [Event Name]`. Always one folder per design when saving multiple files.
+2. Save all the row's deliverables into that new folder:
+   `row_[ID]_final.html`, `row_[ID]_design.html`, `row_[ID]_copy.md`, `row_[ID]_brief.md`
+   (upload HTML as `text/html` and markdown as `text/markdown`, with
+   `disableConversionToGoogleType: true` so they stay as raw files).
+3. Post ONE message to the Slack channel **#twenty2-emails**
+   (channel ID `C0BDWDEQJET`) containing:
+   - the link to the new Drive folder (this is the main thing to send)
+   - the ready-to-paste sheet values below, so the values can be dropped
+     straight into the spreadsheet
+
+### Sheet values (the user pastes these in manually)
+
+The sheet cannot be edited by the routine, so hand these to the user via Slack:
+   - Subject Line — the preferred subject line option
+   - Preview Text — the preview text
+   - Copy Status → "Final"
+   - Design Status → "Ready to edit"
+   - HTML Output → the Drive folder link
+   - Status → "Ready to edit"
 
 ---
 
@@ -159,7 +181,7 @@ When Claude Design completes and `output/row_[ID]_design.html` exists in the rep
 
 - Never copy text from downloaded HTML templates. Those belong to other brands.
 - Always write copy fresh from the topic and Twenty2 voice guidelines.
-- Always update the Google Sheet after every step.
+- The routine cannot write to the Google Sheet. Instead, deliver finished work to Google Drive and hand the sheet values to the user via Slack (#twenty2-emails) for them to paste in.
 - Process one row at a time.
 - If a template file is missing from the repo, add a note in column N and skip that row.
 - Do not invent event details. Use only what is in the sheet.
